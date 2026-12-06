@@ -21,10 +21,10 @@ source: recalls is duckdb.table('data/auto_recalls.csv') extend {
 
     Subject is Subject_old
 
-    #(index_values) n=-1
+    #(index)
     Manufacturer is Manufacturer_old
 
-    #(index_values) n=-1
+    #(index)
     #(doc) Vehicle component affected (e.g. STEERING, AIR BAGS, TIRES)
     component is Component
 
