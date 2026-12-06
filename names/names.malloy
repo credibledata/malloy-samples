@@ -47,13 +47,13 @@ extend {
 }
 include {
   #(doc) Baby name
-  #(index_values) n=-1
+  #(index)
   public: name
   #(doc) US state postal code
-  #(index_values) n=-1
+  #(index)
   public: state
   #(doc) Gender: F or M
-  #(index_values) n=-1
+  #(index)
   public: gender
   #(doc) Birth year
   public: year_born
